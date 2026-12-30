@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Новогодние предсказания</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <main class="page">
+        <div class="lang-switch" role="group" aria-label="Language">
+            <button type="button" class="lang-btn active" data-lang="ru">RU</button>
+            <button type="button" class="lang-btn" data-lang="en">EN</button>
+        </div>
+
+        <header class="hero">
+            <img class="logo" src="/logo.jpg" alt="ONCE — Upon a Story Time">
+            <p class="eyebrow" data-i18n="eyebrow">Игра на 2027 год</p>
+            <h1 data-i18n="title">Новогодние предсказания</h1>
+            <p class="lead" data-i18n="lead">Выберите карточку или получите случайное предсказание.</p>
+        </header>
+
+        <section class="draw">
+            <button id="draw-btn" type="button" data-i18n="draw">Вытянуть предсказание</button>
+            <article id="result" class="result hidden" aria-live="polite">
+                <span class="heart">❤</span>
+                <p id="result-text"></p>
+                <span id="result-id" class="result-id"></span>
+            </article>
+        </section>
+
+        <section>
+            <h2 data-i18n="cards">Все карточки</h2>
+            <div id="cards" class="cards"></div>
+        </section>
+
+        <footer class="footer">
+            <a class="tg-link" href="https://t.me/ITDIDHAPPEN" target="_blank" rel="noopener noreferrer">
+                <img class="tg" src="/tg.jpg" alt="Telegram @ITDIDHAPPEN">
+                <span>Telegram @ITDIDHAPPEN</span>
+            </a>
+        </footer>
+    </main>
+    <script src="/app.js"></script>
+</body>
+</html>

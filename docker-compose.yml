@@ -1,0 +1,10 @@
+services:
+  game:
+    build: .
+    image: game:latest
+    container_name: game
+    restart: unless-stopped
+    ports:
+      - "12345:12345"
+    environment:
+      SERVER_PORT: "12345"
